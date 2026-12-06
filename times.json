@@ -2,12 +2,15 @@
   "date": "2026-12-06",
   "hijri": "26 Jumādā ath-Thāniya 1448",
   "source": "https://edgwareict.org.uk/",
-  "updated_ts": 1796541701,
-  "updated_iso": "2026-12-06T07:21:41Z",
+  "updated_ts": 1796588675,
+  "updated_iso": "2026-12-06T20:24:35Z",
   "prayers": {
     "fajr": {
       "start": "06:05",
       "jamaah": "06:47"
+    },
+    "sunrise": {
+      "start": "07:47"
     },
     "zuhr": {
       "start": "11:57",

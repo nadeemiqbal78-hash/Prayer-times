@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-11",
-  "hijri": "2 Rajab 1448",
+  "date": "2026-12-12",
+  "hijri": "3 Rajab 1448",
   "source": "https://edgwareict.org.uk/",
-  "updated_ts": 1797016948,
-  "updated_iso": "2026-12-11T19:22:28Z",
+  "updated_ts": 1797054469,
+  "updated_iso": "2026-12-12T05:47:49Z",
   "prayers": {
     "fajr": {
-      "start": "06:11",
-      "jamaah": "06:53"
+      "start": "06:12",
+      "jamaah": "06:54"
     },
     "sunrise": {
-      "start": "07:53"
+      "start": "07:54"
     },
     "zuhr": {
       "start": "11:59",
-      "jamaah": "12:30"
+      "jamaah": "12:45"
     },
     "asr": {
       "start": "13:36",
